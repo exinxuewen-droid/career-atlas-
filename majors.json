@@ -1,6 +1,6 @@
 {
   "title": "CAREER ATLAS · 大学专业全就业指南",
-  "version": "2026-11-13",
+  "version": "2026-11-28",
   "homepage": "index.html",
   "majors": [
     {
@@ -58,6 +58,17 @@
       "job_entries": 834,
       "unique_role_names": 824,
       "source_count": 18
+    },
+    {
+      "slug": "clinical-medicine",
+      "title": "临床医学",
+      "path": "clinical-medicine.html",
+      "industries": 23,
+      "tracks": 96,
+      "job_entries": 563,
+      "unique_role_names": 558,
+      "source_count": 15,
+      "special_requirements": "医师执业资格/执业注册/住培/专培与职称需独立核对，学历标签不构成行医许可"
     }
   ],
   "description": "目录索引，具体页面保持为独立离线 HTML。条目数不是实时招聘职位数。"
