@@ -1,0 +1,5 @@
+# Career Atlas is a static, no-build website.
+# The HTML pages (index.html, clinical-medicine.html, etc.) live at repo root.
+# Deploy the repository root so each major page is included in production.
+[build]
+  publish = "."
